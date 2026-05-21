@@ -1,0 +1,20 @@
+2026-05-20T19:34:56.846Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:35:33.124Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:36:05.369Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:36:59.159Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:43:49.898Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:44:25.245Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:44:54.315Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:45:06.081Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+

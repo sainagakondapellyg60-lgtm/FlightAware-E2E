@@ -1,0 +1,20 @@
+2026-05-20T19:35:28.638Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:36:00.874Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:36:46.402Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:37:47.311Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:44:12.389Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:44:49.145Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:44:57.611Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:45:06.302Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+

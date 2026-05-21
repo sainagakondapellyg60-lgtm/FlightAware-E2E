@@ -1,0 +1,1724 @@
+2026-03-26T18:31:45.142Z [INFO]: Navigating to URL
+2026-03-26T18:36:30.709Z [INFO]: Navigating to URL
+2026-03-26T18:36:36.265Z [WARN]: Page loaded warn
+2026-03-26T18:36:36.265Z [DEBUG]: Page loaded successfully
+2026-03-26T18:47:45.691Z [INFO]: Navigating to URL
+2026-03-26T18:47:53.174Z [WARN]: Page loaded warn
+2026-03-26T18:47:53.175Z [DEBUG]: Page loaded successfully
+2026-03-26T19:05:17.895Z [INFO] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Navigating to URL
+2026-03-26T19:05:21.945Z [WARN] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded warn
+2026-03-26T19:05:21.946Z [DEBUG] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded successfully
+2026-03-26T19:16:35.516Z [INFO] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Navigating to URL
+2026-03-26T19:16:41.534Z [WARN] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded warn
+2026-03-26T19:16:41.535Z [DEBUG] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded successfully
+2026-03-26T19:18:31.409Z [INFO] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Navigating to URL
+2026-03-26T19:18:38.328Z [WARN] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded warn
+2026-03-26T19:18:38.329Z [DEBUG] [C:\Users\saina\Desktop\playwrighta\node_modules\logform\printf.js:11]: Page loaded successfully
+2026-03-26T19:20:16.476Z [INFO] [unknown]: Navigating to URL
+2026-03-26T19:20:23.166Z [WARN] [unknown]: Page loaded warn
+2026-03-26T19:20:23.168Z [DEBUG] [unknown]: Page loaded successfully
+2026-03-26T19:25:51.259Z [INFO] [loggerUtil.ts:4]: Navigating to URL
+2026-03-26T19:25:57.675Z [WARN] [loggerUtil.ts:4]: Page loaded warn
+2026-03-26T19:25:57.676Z [DEBUG] [loggerUtil.ts:4]: Page loaded successfully
+2026-03-26T19:34:58.553Z [INFO] [loggerUtil.ts:7]: Navigating to URL
+2026-03-26T19:35:05.757Z [WARN] [loggerUtil.ts:7]: Page loaded warn
+2026-03-26T19:35:05.758Z [DEBUG] [loggerUtil.ts:7]: Page loaded successfully
+2026-03-26T19:37:17.665Z [INFO] [unknown]: Navigating to URL
+2026-03-26T19:37:24.302Z [WARN] [unknown]: Page loaded warn
+2026-03-26T19:37:24.303Z [DEBUG] [unknown]: Page loaded successfully
+2026-03-26T19:39:50.505Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T19:39:57.263Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T19:39:57.267Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T19:42:04.942Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T19:42:11.277Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T19:42:11.278Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T20:35:22.308Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T20:35:27.570Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T20:35:27.570Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T20:36:10.935Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T20:38:22.641Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T20:38:27.046Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T20:38:27.049Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T21:15:03.515Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T21:15:13.287Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T21:15:13.289Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T21:34:21.962Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T21:34:31.722Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T21:34:31.724Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T21:52:05.536Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T21:52:08.648Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-26T21:52:09.686Z [INFO] [uiActions.ts:23]: Filling name entered with: hey-sai
+2026-03-26T21:52:12.722Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T21:52:12.723Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-26T21:57:29.050Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-26T21:57:39.170Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-26T21:57:41.274Z [INFO] [uiActions.ts:23]: Filling name entered with: hey-sai
+2026-03-26T21:57:47.977Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-26T21:57:47.978Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-27T20:00:00.210Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-27T20:00:06.309Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-27T20:58:22.263Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-27T20:58:36.119Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-27T20:58:39.274Z [INFO] [uiActions.ts:24]: Filling name entered with: hey-sai
+2026-03-27T21:01:39.879Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-27T21:01:47.364Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-27T21:02:12.508Z [INFO] [uiActions.ts:24]: Filling name entered with: hey-sai
+2026-03-27T21:02:22.785Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-27T21:02:22.787Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-27T21:04:07.660Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-27T21:04:17.742Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-27T21:04:19.400Z [INFO] [uiActions.ts:24]: Filling name entered with: hey-sai
+2026-03-27T21:04:21.615Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-27T21:04:21.615Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T07:20:40.866Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T07:20:53.418Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:20:01.991Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:20:06.901Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-03-28T08:20:07.087Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T08:20:47.094Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-28T08:20:58.009Z [ERROR] [uiActions.ts:61]: Fill failed: name entered | Error: locator.clear: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByLabel('Name', { exact: true })[22m
+[2m    - locator resolved to <input type="text" required="" id="name-input" name="name-input" data-cy="name-input" data-testid="name-input"/>[22m
+[2m    - fill("")[22m
+[2m  - attempting fill action[22m
+
+2026-03-28T08:23:12.449Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:23:22.709Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-28T08:23:48.408Z [INFO] [uiActions.ts:22]: Filling name entered with: hey-sai
+2026-03-28T08:23:59.196Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T08:23:59.199Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T08:28:10.139Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-03-28T08:28:11.177Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T08:29:45.766Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:32:03.964Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:32:22.569Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-28T08:32:27.719Z [INFO] [uiActions.ts:22]: Filling name entered with: hey-sai
+2026-03-28T08:32:35.481Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T08:32:35.484Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T08:34:33.147Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-03-28T08:34:33.232Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T08:34:45.478Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T08:34:49.793Z [INFO] [uiActions.ts:10]: Clicking: formButton
+2026-03-28T08:34:53.942Z [INFO] [uiActions.ts:22]: Filling name entered with: hey-sai
+2026-03-28T08:35:00.865Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T08:35:00.868Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T09:02:56.411Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-03-28T09:02:56.451Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T09:03:06.922Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T09:03:09.817Z [INFO] [uiActions.ts:26]: Clicking: formButton
+2026-03-28T09:03:13.548Z [INFO] [uiActions.ts:38]: Filling name entered with: hey-sai
+2026-03-28T09:03:19.907Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T09:03:20.014Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T09:14:35.877Z [INFO] [uiActions.ts:76]: Waiting for Awaiting for response text from client
+2026-03-28T09:14:50.338Z [INFO] [ClientSideDelayPage.ts:27]: Returned: Data calculated on the client side.
+2026-03-28T09:14:50.501Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T09:15:04.578Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T09:15:09.412Z [INFO] [uiActions.ts:27]: Clicking: formButton
+2026-03-28T09:15:12.834Z [INFO] [uiActions.ts:39]: Filling name entered with: hey-sai
+2026-03-28T09:15:16.797Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T09:15:16.798Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-28T09:56:42.757Z [INFO] [uiActions.ts:27]: Clicking: click on clientDelay button
+2026-03-28T09:56:43.206Z [INFO] [uiActions.ts:76]: Waiting for Awaiting for response text from client
+2026-03-28T09:56:58.198Z [INFO] [uiActions.ts:64]: Text from client reply: Data calculated on the client side.
+2026-03-28T09:56:58.211Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-28T09:56:58.247Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T10:03:13.664Z [INFO] [uiActions.ts:27]: Clicking: homepage link
+2026-03-28T10:03:14.465Z [INFO] [uiActions.ts:27]: Clicking: Client delay button
+2026-03-28T10:03:15.249Z [INFO] [uiActions.ts:27]: Clicking: clientDelay button
+2026-03-28T10:03:15.692Z [INFO] [uiActions.ts:76]: Waiting for Awaiting for response text from client
+2026-03-28T10:03:30.569Z [INFO] [uiActions.ts:64]: Text from client reply: Data calculated on the client side.
+2026-03-28T10:03:30.574Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-28T10:03:30.595Z [INFO] [verify_clientSideDelay.test.ts:16]: end of test
+2026-03-28T10:43:53.596Z [INFO] [uiActions.ts:27]: Clicking: homepage link
+2026-03-28T10:43:57.471Z [INFO] [uiActions.ts:27]: Clicking: Client delay button
+2026-03-28T10:44:00.192Z [INFO] [uiActions.ts:27]: Clicking: clientDelay button
+2026-03-28T10:44:01.456Z [INFO] [uiActions.ts:76]: Waiting for Awaiting for response text from client
+2026-03-28T10:44:16.750Z [INFO] [uiActions.ts:64]: Text from client reply: Data calculated on the client side.
+2026-03-28T10:44:16.783Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-28T10:44:16.819Z [INFO] [verify_clientSideDelay.test.ts:17]: end of test
+2026-03-28T10:44:38.282Z [INFO] [uiActions.ts:27]: Clicking: homepage link
+2026-03-28T10:44:39.587Z [INFO] [uiActions.ts:27]: Clicking: dynamic id link on dashboard
+2026-03-28T10:44:41.110Z [INFO] [uiActions.ts:27]: Clicking: dynamic id button
+2026-03-28T10:44:42.474Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-28T10:44:43.262Z [INFO] [uiActions.ts:27]: Clicking: dynamic id button
+2026-03-28T10:44:47.876Z [INFO] [uiActions.ts:27]: Clicking: formButton
+2026-03-28T10:44:51.015Z [INFO] [uiActions.ts:39]: Filling name entered with: hey-sai
+2026-03-28T10:44:57.372Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-28T10:44:57.387Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-30T17:25:07.131Z [INFO] [uiActions.ts:27]: Clicking: homepage link
+2026-03-30T17:25:08.213Z [INFO] [uiActions.ts:27]: Clicking: Client delay button
+2026-03-30T17:25:09.293Z [INFO] [uiActions.ts:27]: Clicking: clientDelay button
+2026-03-30T17:25:10.213Z [INFO] [uiActions.ts:84]: Waiting for Awaiting for response text from client to be visisble
+2026-03-30T17:25:25.711Z [INFO] [uiActions.ts:69]: Text from client reply: Data calculated on the client side.
+2026-03-30T17:25:25.777Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-30T17:25:26.012Z [INFO] [verify_clientSideDelay.test.ts:17]: end of test
+2026-03-30T17:25:49.877Z [INFO] [uiActions.ts:27]: Clicking: homepage link
+2026-03-30T17:25:51.538Z [INFO] [uiActions.ts:27]: Clicking: dynamic id link on dashboard
+2026-03-30T17:25:52.925Z [INFO] [uiActions.ts:27]: Clicking: dynamic id button
+2026-03-30T17:25:53.578Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-30T17:25:55.319Z [INFO] [uiActions.ts:27]: Clicking: dynamic id button
+2026-03-30T17:25:57.075Z [INFO] [uiActions.ts:27]: Clicking: formButton
+2026-03-30T17:26:00.364Z [INFO] [uiActions.ts:39]: Filling name entered with: hey-sai
+2026-03-30T17:26:04.545Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-30T17:26:04.547Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-30T17:40:09.695Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-30T17:40:30.880Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-30T19:44:00.412Z [INFO] [uiActions.ts:28]: [undefined] Clicking: homepage link
+2026-03-30T19:44:03.462Z [INFO] [uiActions.ts:28]: [undefined] Clicking: Client delay button
+2026-03-30T19:44:05.733Z [INFO] [uiActions.ts:28]: [undefined] Clicking: clientDelay button
+2026-03-30T19:44:10.394Z [INFO] [uiActions.ts:85]: [undefined] Waiting for Awaiting for response text from client to be visisble
+2026-03-30T19:44:22.882Z [INFO] [uiActions.ts:70]: [undefined] Text from client reply: Data calculated on the client side.
+2026-03-30T19:44:22.883Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-30T19:44:22.890Z [INFO] [verify_clientSideDelay.test.ts:17]: end of test
+2026-03-30T19:44:39.740Z [INFO] [uiActions.ts:28]: [undefined] Clicking: homepage link
+2026-03-30T19:44:45.287Z [INFO] [uiActions.ts:28]: [undefined] Clicking: dynamic id link on dashboard
+2026-03-30T19:44:48.201Z [INFO] [uiActions.ts:28]: [undefined] Clicking: dynamic id button
+2026-03-30T19:44:50.103Z [INFO] [uiActions.ts:28]: [undefined] Clicking: dynamic id button
+2026-03-30T19:44:54.084Z [INFO] [verifyChecked.test.ts:10]: Navigating to URL
+2026-03-30T19:44:55.821Z [INFO] [uiActions.ts:28]: [undefined] Clicking: formButton
+2026-03-30T19:44:56.860Z [INFO] [uiActions.ts:40]: [undefined] Filling name entered with: hey-sai
+2026-03-30T19:44:59.124Z [WARN] [verifyChecked.test.ts:19]: Page loaded warn
+2026-03-30T19:44:59.125Z [DEBUG] [verifyChecked.test.ts:20]: Page loaded successfully
+2026-03-30T22:00:45.521Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-30T22:00:55.976Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-30T22:00:57.270Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-30T22:00:58.589Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-30T22:00:58.833Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: homepage link
+2026-03-30T22:00:59.889Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-30T22:01:01.369Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-30T22:01:01.526Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-30T22:01:01.679Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-30T22:01:03.220Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-30T22:01:04.736Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-30T22:01:05.595Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-30T22:01:05.875Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-30T22:01:06.800Z [INFO] [uiActions.ts:84]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-30T22:01:07.852Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-30T22:01:10.654Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-30T22:01:11.904Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-30T22:01:13.702Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-30T22:01:16.521Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-30T22:01:18.323Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-30T22:01:20.398Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-30T22:01:21.993Z [INFO] [uiActions.ts:69]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-30T22:01:22.007Z [INFO] [ClientSideDelayPage.ts:26]: Returned: Data calculated on the client side.
+2026-03-30T22:01:22.048Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-30T22:01:37.106Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: homepage link
+2026-03-30T22:01:38.090Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-30T22:01:38.099Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-30T22:01:38.118Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-30T22:01:40.384Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-30T22:01:41.627Z [INFO] [uiActions.ts:27]: [Unnamed Test] Clicking: formButton
+2026-03-30T22:01:42.739Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-30T22:01:45.352Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 26dff5a9-0796-c453-9fe2-490280a84943 and 4df93ff2-4a9f-7a4e-d446-164b69014ef5
+2026-03-30T22:01:45.406Z [INFO] [uiActions.ts:39]: [Unnamed Test] Filling name entered with: hey-sai
+2026-03-30T22:01:48.667Z [INFO] [verifyChecked.test.ts:14]: Checked values: [true,true]
+2026-03-30T22:01:49.693Z [INFO] [verifyChecked.test.ts:16]: Unchecked values: [false]
+2026-03-30T22:01:49.695Z [WARN] [verifyChecked.test.ts:18]: Page loaded warn
+2026-03-30T22:01:49.696Z [DEBUG] [verifyChecked.test.ts:19]: Page loaded successfully
+2026-03-30T22:01:55.824Z [INFO] [verifyModalclick.test.ts:15]: Product grid visible: true
+2026-03-30T22:01:55.863Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-30T22:01:56.030Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-30T22:01:56.031Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-30T22:02:14.406Z [INFO] [verifyModalclick.test.ts:15]: Product grid visible: true
+2026-03-30T22:02:14.575Z [INFO] [shopcart.ts:44]: Product count on page: 10
+2026-03-30T22:02:18.366Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-30T22:02:18.366Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-30T22:15:16.414Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-30T22:15:21.278Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: homepage link
+2026-03-30T22:15:25.061Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-30T22:15:25.408Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-30T22:15:25.461Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-30T22:15:26.814Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-30T22:15:27.447Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-30T22:15:27.899Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-30T22:15:28.655Z [INFO] [uiActions.ts:84]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-30T22:15:28.881Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-30T22:15:30.297Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-30T22:15:31.314Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-30T22:15:32.090Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-30T22:15:33.548Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-30T22:15:35.538Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-30T22:15:36.755Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-30T22:15:37.539Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-30T22:15:38.294Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-30T22:15:39.020Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-30T22:15:40.547Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-30T22:15:41.199Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-30T22:15:43.820Z [INFO] [uiActions.ts:69]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-30T22:15:43.822Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-30T22:15:43.866Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-30T22:16:07.055Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: homepage link
+2026-03-30T22:16:08.153Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-30T22:16:08.173Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-30T22:16:09.094Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-30T22:16:09.777Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-30T22:16:11.707Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-30T22:16:13.262Z [INFO] [uiActions.ts:27]: [Unnamed Test] Clicking: formButton
+2026-03-30T22:16:13.714Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: f6c51597-96e0-22ad-0672-79d34164ae97 and ac876fff-ac49-2938-b909-7683a0673de9
+2026-03-30T22:16:16.605Z [INFO] [uiActions.ts:39]: [Unnamed Test] Filling name entered with: hey-sai
+2026-03-30T22:16:19.892Z [INFO] [verifyChecked.test.ts:14]: Checked values: [true,true]
+2026-03-30T22:16:20.627Z [INFO] [verifyChecked.test.ts:16]: Unchecked values: [false]
+2026-03-30T22:16:20.629Z [WARN] [verifyChecked.test.ts:18]: Page loaded warn
+2026-03-30T22:16:20.630Z [DEBUG] [verifyChecked.test.ts:19]: Page loaded successfully
+2026-03-30T22:16:24.854Z [INFO] [verifyModalclick.test.ts:15]: Product grid visible: true
+2026-03-30T22:16:24.885Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-30T22:16:25.085Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-30T22:16:25.088Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-30T22:16:36.487Z [INFO] [verifyModalclick.test.ts:15]: Product grid visible: true
+2026-03-30T22:16:36.576Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-30T22:16:36.754Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-30T22:16:36.755Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T10:30:27.450Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-31T10:30:33.961Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T10:30:36.828Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T10:30:36.831Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T10:30:39.803Z [INFO] [uiActions.ts:27]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T10:30:41.662Z [INFO] [uiActions.ts:84]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T10:30:46.937Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-31T10:30:48.999Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-31T10:30:50.459Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-31T10:30:51.228Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-31T10:30:52.578Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-31T10:30:53.259Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-31T10:30:53.884Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-31T10:30:55.233Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-31T10:30:56.263Z [INFO] [uiActions.ts:69]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T10:30:56.265Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T10:30:56.271Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T10:30:56.648Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-31T10:30:57.942Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-31T10:30:58.982Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-31T10:30:59.686Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-31T10:31:00.735Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-31T10:31:01.629Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-31T10:31:02.298Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-31T10:31:08.545Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T10:31:09.732Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T10:31:10.443Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T10:31:10.449Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T10:31:11.770Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T10:31:13.787Z [INFO] [uiActions.ts:27]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T10:31:16.378Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 637e20af-2f12-a63e-35cd-80399b444623 and 4932498b-6cd7-985c-286d-0e1bcbbc4fd5
+2026-03-31T10:31:29.112Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T10:31:29.228Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T10:31:29.506Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T10:31:29.507Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T10:31:36.921Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T10:31:57.190Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T10:31:57.225Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T10:31:57.286Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T10:31:57.286Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T10:48:00.451Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T10:48:03.089Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T10:48:03.093Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T10:48:05.080Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T10:48:05.770Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T10:48:06.425Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T10:48:08.579Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T10:48:08.585Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T10:48:10.328Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T10:48:12.532Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T10:48:14.389Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T10:48:15.162Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: b0adc235-2024-73c4-e870-bc08983c6b9a and afa38b59-3991-cf0e-16c9-04525e6d0818
+2026-03-31T10:48:21.117Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T10:48:21.124Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T10:48:21.160Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T10:48:30.344Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T10:48:30.364Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T10:48:30.416Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T10:48:30.417Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:20:24.393Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-31T12:20:32.546Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T12:20:34.118Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T12:20:34.132Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T12:20:35.781Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T12:20:36.830Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T12:20:38.150Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-31T12:20:39.094Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-31T12:20:39.937Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-31T12:20:40.599Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-31T12:20:41.170Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-31T12:20:41.739Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-31T12:20:42.418Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-31T12:20:43.082Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-31T12:20:43.755Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-31T12:20:44.409Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-31T12:20:44.998Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-31T12:20:45.601Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-31T12:20:46.176Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-31T12:20:47.005Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-31T12:20:48.130Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-31T12:20:51.873Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T12:20:51.876Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T12:20:51.895Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T12:20:57.113Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T12:20:58.041Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T12:20:58.070Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T12:20:59.016Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:21:00.626Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:21:02.159Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 6446b8ba-8c2b-4ab0-9dd1-8deb52a83963 and 6c498f9a-ec47-8ac0-5f3c-b93480278d77
+2026-03-31T12:21:05.525Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T12:21:17.632Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:21:17.678Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:21:17.743Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:21:17.745Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:21:19.404Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T12:21:47.443Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:21:47.541Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:21:47.636Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:21:47.640Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:25:24.583Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-31T12:25:28.458Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T12:25:30.505Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T12:25:30.520Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T12:25:31.798Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T12:25:31.832Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-31T12:25:32.525Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-31T12:25:32.657Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T12:25:33.235Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-31T12:25:34.096Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-31T12:25:34.679Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-31T12:25:35.243Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-31T12:25:35.835Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-31T12:25:36.431Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-31T12:25:36.991Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-31T12:25:37.613Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-31T12:25:38.253Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-31T12:25:38.761Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-31T12:25:39.248Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-31T12:25:39.737Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-31T12:25:40.431Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-31T12:25:47.754Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T12:25:47.755Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T12:25:47.776Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T12:25:47.912Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T12:25:48.780Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T12:25:48.804Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T12:25:49.926Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:25:51.568Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:25:53.342Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: b44e418f-61b5-fd41-2a36-25470a26fac6 and cfd7afc4-8f04-7411-62d6-f8c65c71839d
+2026-03-31T12:25:56.397Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T12:26:02.204Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:26:02.361Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:26:02.460Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:26:02.461Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:26:13.151Z [INFO] [verifyChecked.test.ts:9]: Navigating to URL
+2026-03-31T12:26:18.315Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:26:18.336Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:26:18.392Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:26:18.392Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:41:24.956Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-31T12:41:29.552Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T12:41:32.404Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T12:41:32.449Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T12:41:33.995Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T12:41:35.993Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T12:41:41.079Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-31T12:41:42.848Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-31T12:41:43.883Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-31T12:41:44.981Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-31T12:41:45.848Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-31T12:41:46.646Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-31T12:41:47.307Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-31T12:41:48.045Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-31T12:41:48.737Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-31T12:41:49.431Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-31T12:41:49.961Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-31T12:41:50.439Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-31T12:41:50.662Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T12:41:50.664Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T12:41:50.698Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T12:41:51.038Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-31T12:41:51.834Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-31T12:41:52.308Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-31T12:41:56.124Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-03-31T12:41:58.126Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-03-31T12:41:59.726Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-03-31T12:42:00.736Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-03-31T12:42:01.113Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-03-31T12:42:01.820Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-03-31T12:42:02.284Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-03-31T12:42:02.724Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-03-31T12:42:02.725Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-03-31T12:42:02.726Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-03-31T12:42:05.222Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T12:42:05.953Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T12:42:05.964Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T12:42:06.856Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:42:08.331Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T12:42:09.219Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:42:09.266Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:42:09.354Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:42:09.355Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T12:42:10.009Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 8bd89f70-c03d-d754-0af1-e7a2b9b840be and c0ae93d3-453c-bba2-c7ce-2aa886a71df6
+2026-03-31T12:42:19.189Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T12:42:19.210Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T12:42:19.250Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T12:42:19.251Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T13:10:24.943Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-03-31T13:10:29.540Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-03-31T13:10:31.855Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-03-31T13:10:31.993Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-03-31T13:10:32.004Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-03-31T13:10:33.126Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-03-31T13:10:33.775Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-03-31T13:10:34.409Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-03-31T13:10:35.015Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-03-31T13:10:35.302Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-03-31T13:10:35.937Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-03-31T13:10:36.630Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-03-31T13:10:37.405Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-03-31T13:10:38.056Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-03-31T13:10:38.591Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-03-31T13:10:39.136Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-03-31T13:10:39.769Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-03-31T13:10:40.201Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-03-31T13:10:40.631Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-03-31T13:10:41.080Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-03-31T13:10:41.793Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-03-31T13:10:49.947Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-03-31T13:10:49.974Z [INFO] [ClientSideDelayPage.ts:25]: Returned: Data calculated on the client side.
+2026-03-31T13:10:50.091Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-03-31T13:10:51.423Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-03-31T13:10:52.259Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-03-31T13:10:52.371Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-03-31T13:10:53.484Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T13:10:54.968Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-03-31T13:10:56.596Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 6be62657-d69f-f5af-7bb6-848f121662fd and 218e959d-773e-f117-eaa7-09c3055f8ac8
+2026-03-31T13:10:58.427Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-03-31T13:11:00.029Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-03-31T13:11:01.538Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-03-31T13:11:02.525Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-03-31T13:11:03.140Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-03-31T13:11:03.864Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-03-31T13:11:04.360Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-03-31T13:11:04.871Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-03-31T13:11:04.872Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-03-31T13:11:04.872Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-03-31T13:11:10.772Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T13:11:10.814Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T13:11:10.880Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T13:11:10.880Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-03-31T13:11:20.157Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-03-31T13:11:20.171Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-03-31T13:11:20.202Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-03-31T13:11:20.202Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T19:51:11.645Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T19:51:18.919Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T19:51:20.632Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T19:51:20.638Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T19:51:21.119Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T19:51:21.770Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T19:51:21.822Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T19:51:22.305Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T19:51:23.196Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T19:51:23.528Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T19:51:23.951Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T19:51:24.850Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T19:51:25.412Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T19:51:26.455Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T19:51:27.700Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T19:51:28.769Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T19:51:29.434Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T19:51:30.331Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T19:51:31.403Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T19:51:32.159Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T19:51:32.868Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T19:51:34.225Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T19:51:38.407Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T19:51:38.408Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T19:51:38.414Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T19:51:42.959Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T19:51:45.740Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T19:51:45.778Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T19:51:47.976Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T19:51:50.878Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T19:51:54.206Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: bf1b731b-eca5-ecc9-c5ae-2cc220483c5e and bd985371-e643-027d-888c-0d7e7e867298
+2026-04-01T19:52:12.474Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T19:52:13.307Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T19:52:13.903Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Prompt button
+2026-04-01T19:52:14.879Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: confirm button
+2026-04-01T19:52:15.901Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Alert button
+2026-04-01T19:52:17.417Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T19:52:19.428Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T19:52:22.346Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T19:52:23.887Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T19:52:24.907Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T19:52:26.061Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T19:52:28.258Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T19:52:29.818Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T19:52:29.935Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T19:52:29.952Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T19:52:29.953Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T19:52:30.187Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T19:52:30.275Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T19:52:30.277Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T19:52:45.893Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T19:52:46.404Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T19:52:46.669Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T19:52:46.684Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:03:14.655Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:03:19.952Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:03:24.099Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:03:24.452Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:03:26.443Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:03:27.310Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:03:27.589Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:03:28.952Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:03:29.971Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:03:31.840Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:03:32.808Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:03:33.508Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:03:34.149Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:03:35.389Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:03:36.468Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:03:37.161Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:03:38.112Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:03:39.016Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:03:39.916Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:03:42.297Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:03:42.445Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:03:42.456Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:03:42.817Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:03:43.506Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:03:44.723Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:04:06.140Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:04:07.255Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:04:07.286Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:04:08.331Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:04:09.685Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T20:04:10.681Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:04:10.864Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Prompt button
+2026-04-01T20:04:11.830Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: confirm button
+2026-04-01T20:04:12.635Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: e53facde-25e3-2d18-6e46-ced4f7f62054 and b7872fa7-eb45-bca3-7484-54770d718671
+2026-04-01T20:04:12.666Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Alert button
+2026-04-01T20:04:13.466Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T20:04:15.779Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T20:04:17.958Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T20:04:21.002Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T20:04:21.812Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T20:04:22.547Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:04:22.584Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:04:22.737Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:04:22.737Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:04:23.284Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T20:04:24.533Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T20:04:26.633Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T20:04:27.808Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T20:04:27.812Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T20:04:27.816Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T20:04:52.522Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:04:52.846Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:04:53.132Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:04:53.138Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:07:29.637Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:07:32.144Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:07:32.467Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:07:34.190Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:07:34.193Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:07:34.396Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:07:34.408Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:07:35.575Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:07:35.704Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:07:36.419Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:07:38.547Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:07:41.313Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: b8702617-bf13-e2fb-0da6-610a3c8c2459 and f0bfe61a-e080-9c04-e40e-1b731169d7c4
+2026-04-01T20:07:42.212Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:07:43.540Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:07:44.315Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:07:44.900Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:07:46.020Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:07:46.780Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:07:47.632Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:07:48.429Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:07:49.579Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:07:50.282Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:07:51.222Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:07:51.458Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:07:51.474Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:07:51.475Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:07:51.481Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:07:51.493Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:07:51.578Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:07:51.579Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:07:51.897Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:07:52.846Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:07:54.092Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:07:54.869Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:07:55.337Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:08:03.612Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:08:03.679Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:08:03.814Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:08:03.816Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:15:32.973Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:15:36.603Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:15:38.652Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:15:39.608Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:15:39.634Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:15:42.017Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:15:42.026Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:15:42.020Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:15:43.212Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:15:43.220Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:15:45.969Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:15:46.110Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:15:46.638Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:15:47.236Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:15:47.999Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: b5f00cb8-0379-f8f3-f19f-06070326d8da and 6c745e08-3bda-4b0e-c24f-b6f351020aac
+2026-04-01T20:15:48.315Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:15:49.073Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:15:50.341Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:15:50.970Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:15:51.670Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:15:52.640Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:15:53.703Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:15:54.634Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:15:55.285Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:15:55.370Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:15:55.397Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:15:55.455Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:15:55.456Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:15:55.720Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:15:56.670Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:15:57.639Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:15:58.200Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:15:58.201Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:15:58.206Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:15:58.278Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:16:06.589Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:16:06.615Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:16:06.673Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:16:06.675Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:18:46.484Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:18:48.389Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:18:48.475Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:18:49.308Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:18:49.312Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:18:49.962Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:18:50.105Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:18:54.398Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:18:56.051Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:19:00.333Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:19:00.589Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:19:06.918Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:19:07.020Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:19:09.002Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:19:09.681Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:19:10.188Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:19:10.389Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 20f81879-5d8e-7757-07f2-371e47149bd7 and 7bc93be9-7f37-a713-7ef0-8a28baef2041
+2026-04-01T20:19:10.680Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:19:11.139Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:19:11.604Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:19:12.183Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:19:12.834Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:19:13.536Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:19:13.618Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:19:13.620Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:19:13.627Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:19:14.102Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:19:14.739Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:19:15.802Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:19:16.466Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:19:17.049Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:19:17.761Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:19:17.991Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:19:18.106Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:19:18.107Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:19:31.699Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:19:31.764Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:19:31.891Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:19:31.892Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:27:23.074Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:27:30.318Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:27:31.940Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:27:31.943Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:27:48.817Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:27:56.579Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:27:58.610Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:27:58.617Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:28:00.881Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:28:02.006Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:28:09.940Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:28:10.898Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:28:11.823Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:28:13.215Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:28:14.614Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:28:15.611Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:28:16.760Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:28:17.110Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:28:17.112Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:28:17.118Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:28:18.148Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:28:19.235Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:28:19.959Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:28:20.551Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:28:21.201Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:28:21.835Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:28:22.155Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:28:22.719Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:28:23.297Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:28:23.307Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:28:23.832Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:28:24.545Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:28:25.190Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:28:29.334Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:28:32.875Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: a6f99d1a-1467-ef3a-a0f2-9fed5a1820e3 and 3e3493e4-bd3b-89a0-7fea-af5c81759782
+2026-04-01T20:28:46.345Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:28:48.839Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:28:50.012Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:28:50.028Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:28:52.153Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:28:52.633Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:28:53.484Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:28:53.675Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:28:54.213Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:28:55.038Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:28:55.689Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:28:56.373Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:28:56.934Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:28:57.528Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:28:58.183Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:28:59.193Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:28:59.783Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:29:00.682Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:29:01.499Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:29:01.959Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:29:03.184Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:29:03.682Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:29:08.450Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:29:08.452Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:29:08.462Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:29:08.667Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:29:09.709Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:29:09.712Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:29:10.870Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:29:12.537Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:29:14.068Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T20:29:14.189Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 4934c49a-3bc5-3596-5102-9f42ffec6f51 and a8a3c407-28b1-02dd-c2af-39c3412e4abe
+2026-04-01T20:29:15.118Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Prompt button
+2026-04-01T20:29:15.642Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: confirm button
+2026-04-01T20:29:16.110Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T20:29:16.145Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Alert button
+2026-04-01T20:29:16.958Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T20:29:23.029Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T20:29:24.986Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:29:25.531Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:29:26.515Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:29:26.565Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:29:31.106Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T20:29:32.050Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T20:29:32.442Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T20:29:32.967Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T20:29:33.633Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T20:29:34.120Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T20:29:34.121Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T20:29:34.121Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T20:29:43.023Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:29:43.066Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:29:43.177Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:29:43.178Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:47:03.060Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:47:09.213Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:47:10.588Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:47:10.590Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:47:12.810Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:47:14.050Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:47:14.380Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:47:15.630Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:47:16.629Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:47:17.740Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:47:18.721Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:47:19.434Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:47:20.146Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:47:21.198Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:47:22.296Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:47:23.174Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:47:23.947Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:47:25.588Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:47:26.864Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:47:28.805Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:47:29.126Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:47:29.127Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:47:29.135Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:47:30.076Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:47:31.443Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:47:38.419Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:47:39.643Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T20:47:39.710Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:47:39.712Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:47:40.632Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:47:40.645Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Prompt button
+2026-04-01T20:47:41.398Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: confirm button
+2026-04-01T20:47:41.890Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Alert button
+2026-04-01T20:47:42.454Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:47:42.772Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T20:47:44.126Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 2b7d350e-e7b8-c0f9-e8b3-49e7686fca50 and 63194bd8-8e72-5200-2e8e-5622168a77d4
+2026-04-01T20:47:45.098Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T20:47:47.737Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T20:47:50.117Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T20:47:50.719Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:47:50.814Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:47:50.936Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:47:50.940Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:47:51.090Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T20:47:52.076Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T20:47:52.639Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T20:47:53.408Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T20:47:54.139Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T20:47:54.141Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T20:47:54.143Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T20:48:04.099Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:48:04.116Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:48:04.154Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:48:04.155Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:56:20.547Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T20:56:23.220Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T20:56:25.097Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T20:56:25.130Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T20:56:26.689Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T20:56:27.524Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T20:56:27.799Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T20:56:28.838Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T20:56:30.341Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T20:56:31.630Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T20:56:32.365Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T20:56:33.152Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T20:56:33.821Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T20:56:34.505Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T20:56:35.189Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T20:56:35.753Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T20:56:36.498Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T20:56:37.589Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T20:56:38.890Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T20:56:40.076Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T20:56:41.237Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T20:56:42.440Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T20:56:42.645Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T20:56:42.647Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T20:56:42.712Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T20:56:57.565Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T20:57:01.104Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T20:57:01.157Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T20:57:02.496Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:57:04.607Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T20:57:07.348Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T20:57:07.848Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 34b9831b-c981-3e08-2dc8-75b2cab7a42c and d8fd6c19-7436-2804-7081-8f2bd0e8f7cb
+2026-04-01T20:57:08.946Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Prompt button
+2026-04-01T20:57:09.637Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: confirm button
+2026-04-01T20:57:10.321Z [INFO] [uiActions.ts:28]: [verify dialogs] Clicking: Alert button
+2026-04-01T20:57:11.011Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T20:57:14.229Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T20:57:19.847Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:57:21.644Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:57:21.895Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:57:21.896Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T20:57:25.394Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T20:57:28.828Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T20:57:30.016Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T20:57:30.572Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T20:57:31.077Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T20:57:31.911Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T20:57:32.364Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T20:57:32.367Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T20:57:32.368Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T20:57:45.262Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T20:57:45.403Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T20:57:45.563Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T20:57:45.565Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:08:33.983Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T21:08:42.301Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T21:08:48.008Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T21:08:48.342Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T21:08:49.130Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T21:08:51.257Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T21:08:51.779Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T21:08:52.697Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T21:08:53.616Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T21:08:56.822Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T21:09:01.508Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T21:09:03.979Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T21:09:07.308Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T21:09:09.469Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T21:09:09.494Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T21:09:09.590Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T21:09:10.351Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T21:09:12.222Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T21:09:13.684Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T21:09:15.127Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T21:09:16.063Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T21:10:00.878Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T21:10:21.916Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T21:10:24.450Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T21:10:24.459Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T21:10:25.568Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T21:10:27.707Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T21:10:28.642Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T21:10:30.549Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T21:10:30.997Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T21:10:33.193Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T21:10:35.315Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T21:10:37.204Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T21:10:43.979Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Waiting for failed: Awaiting for response text from client | Error: locator.waitFor: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for locator('.bg-success') to be visible[22m
+
+2026-04-01T21:10:49.676Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T21:10:51.617Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T21:10:51.775Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T21:10:51.892Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T21:10:52.416Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T21:10:52.418Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T21:10:52.605Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T21:10:53.192Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:10:53.228Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T21:10:53.957Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T21:10:54.547Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T21:10:54.632Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:10:55.919Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 38a8517b-8a5b-2db7-4261-aef44831b761 and a9241bfc-7818-9e50-4f80-c2db14c1d3f5
+2026-04-01T21:10:57.302Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T21:10:58.879Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T21:10:59.481Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T21:11:00.647Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T21:11:01.179Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T21:11:02.062Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:11:02.088Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:11:02.153Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:11:02.153Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:11:02.367Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T21:11:02.367Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T21:11:02.368Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T21:11:14.207Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:11:14.242Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:11:14.312Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:11:14.313Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:12:07.772Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T21:12:10.858Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T21:12:12.688Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T21:12:12.748Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T21:12:14.206Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T21:12:14.924Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T21:12:15.557Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T21:12:15.836Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T21:12:16.733Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T21:12:17.805Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T21:12:18.754Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T21:12:19.670Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T21:12:20.697Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T21:12:21.503Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T21:12:22.484Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T21:12:23.419Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T21:12:24.602Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T21:12:25.500Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T21:12:26.369Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T21:12:27.026Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T21:12:27.636Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T21:12:29.169Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T21:12:30.629Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T21:12:30.631Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T21:12:30.723Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T21:12:41.189Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T21:12:42.159Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T21:12:42.186Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T21:12:43.185Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:12:44.757Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:12:46.291Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 863d3db3-bc4f-8d47-9c01-4f6b6ffe6afe and f82538ec-970f-2c82-2bd2-896655c4288d
+2026-04-01T21:12:49.281Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T21:12:53.062Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T21:12:56.282Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T21:12:58.193Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T21:12:59.430Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T21:12:59.580Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T21:13:00.287Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T21:13:00.747Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T21:13:00.968Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T21:13:01.151Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T21:13:01.602Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T21:13:01.849Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T21:13:02.734Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T21:13:02.735Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T21:13:02.736Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T21:13:08.362Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:13:08.446Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:13:08.534Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:13:08.541Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:13:21.632Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:13:21.707Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:13:21.813Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:13:21.815Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:16:28.433Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T21:16:35.018Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T21:16:35.729Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T21:16:36.349Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T21:16:36.946Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T21:16:37.527Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T21:16:38.044Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T21:16:38.567Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T21:16:39.196Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T21:16:39.669Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T21:16:40.161Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T21:16:40.668Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T21:16:41.360Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T21:16:41.995Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T21:16:42.491Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T21:16:43.662Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T21:16:44.094Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T21:16:44.261Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T21:16:45.318Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T21:16:45.334Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T21:16:46.420Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T21:16:47.050Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T21:17:01.955Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T21:17:01.957Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T21:17:01.975Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T21:17:02.038Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T21:17:02.864Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T21:17:02.947Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T21:17:03.952Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:17:05.428Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:17:06.785Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: acf701ef-b166-855e-ee82-80e2e1f19e23 and 0a2ae1ae-03b8-23b1-3e8d-5ae05f6ba495
+2026-04-01T21:17:09.747Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T21:17:10.560Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T21:17:10.788Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T21:17:15.850Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T21:17:18.876Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T21:17:21.242Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T21:17:34.822Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:17:34.936Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:17:35.075Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:17:35.077Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:17:41.541Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T21:17:50.175Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T21:17:52.041Z [ERROR] [uiActions.ts:96]: [verify checked] Fill failed: password | Error: locator.clear: Target page, context or browser has been closed
+2026-04-01T21:18:06.966Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T21:18:19.363Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:18:19.502Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:18:19.731Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:18:19.733Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:18:27.772Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T21:18:33.693Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T21:18:40.005Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T21:18:40.595Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T21:18:41.326Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T21:18:42.240Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T21:18:42.768Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T21:18:42.770Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T21:18:42.772Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T21:19:32.179Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T21:19:34.968Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T21:19:37.475Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T21:19:37.499Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T21:19:39.124Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T21:19:39.358Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T21:19:40.159Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T21:19:40.202Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T21:19:41.135Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T21:19:42.434Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T21:19:44.016Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T21:19:44.953Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T21:19:45.883Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T21:19:46.583Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T21:19:47.233Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T21:19:47.780Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T21:19:48.282Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T21:19:48.718Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T21:19:49.145Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T21:19:49.592Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T21:19:50.035Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T21:19:50.504Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T21:19:54.818Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T21:19:54.835Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T21:19:54.884Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T21:19:56.301Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T21:19:57.099Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T21:19:57.107Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T21:19:57.912Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:19:59.295Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T21:20:00.716Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: cb5e2fac-52ae-4fe3-49f2-6c5c03722505 and 1f8fa27f-d57c-b62c-c17f-f1d8dd638f8f
+2026-04-01T21:20:02.129Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T21:20:03.097Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T21:20:03.703Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T21:20:04.269Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T21:20:04.672Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T21:20:04.958Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T21:20:06.838Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T21:20:09.337Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T21:20:11.360Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T21:20:11.786Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T21:20:12.356Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:20:12.429Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:20:12.547Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:20:12.548Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T21:20:12.588Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T21:20:13.512Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T21:20:14.701Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T21:20:14.703Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T21:20:14.704Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T21:20:28.738Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T21:20:28.851Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T21:20:28.934Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T21:20:28.935Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:23:36.174Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T22:23:40.176Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T22:23:44.659Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T22:23:44.693Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T22:23:46.900Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T22:23:47.062Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T22:23:47.717Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T22:23:47.908Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T22:23:49.219Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T22:23:49.802Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T22:23:50.394Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T22:23:51.128Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T22:23:51.978Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T22:23:52.764Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T22:23:53.368Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T22:23:54.507Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T22:23:55.423Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T22:23:56.346Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T22:23:57.829Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T22:23:58.907Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T22:23:59.803Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T22:24:00.430Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T22:24:02.853Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T22:24:02.856Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T22:24:02.862Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T22:24:09.302Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T22:24:09.706Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T22:24:10.403Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T22:24:10.407Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T22:24:10.994Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T22:24:11.887Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:24:12.003Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T22:24:12.623Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T22:24:13.550Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T22:24:14.379Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:24:15.040Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T22:24:16.177Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 79898d43-4651-4c8c-fe96-0b7036b63dd2 and 77290bd1-5f85-27bf-02e1-1fe525ba6a8c
+2026-04-01T22:24:19.651Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T22:24:21.935Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T22:24:22.739Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:24:22.847Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:24:23.006Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:24:23.007Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:24:23.263Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T22:24:23.912Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T22:24:24.833Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T22:24:25.250Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T22:24:25.799Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T22:24:25.800Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T22:24:25.800Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T22:24:33.479Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:24:33.510Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:24:33.557Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:24:33.558Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:27:42.629Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T22:27:45.174Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T22:27:48.826Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T22:27:48.943Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T22:27:51.211Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T22:27:52.653Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T22:27:52.691Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T22:27:55.809Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T22:27:57.641Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T22:28:00.054Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T22:28:00.951Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T22:28:02.496Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T22:28:03.505Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T22:28:04.400Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T22:28:05.072Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T22:28:06.756Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T22:28:07.162Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T22:28:07.166Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T22:28:07.188Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T22:28:07.429Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T22:28:08.142Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T22:28:09.115Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T22:28:09.945Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T22:28:10.789Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T22:28:11.810Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T22:28:15.455Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T22:28:15.779Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T22:28:16.735Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T22:28:16.739Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T22:28:17.060Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T22:28:17.807Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T22:28:18.068Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:28:18.566Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T22:28:19.308Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T22:28:20.489Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:28:20.883Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T22:28:21.907Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 0f0632be-8907-ff9d-b360-27baac74c3ec and 086f3ac6-d58e-908d-d562-fb8cd3b76674
+2026-04-01T22:28:24.567Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T22:28:27.952Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T22:28:30.155Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:28:30.191Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:28:30.212Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T22:28:30.245Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:28:30.246Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:28:30.566Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T22:28:30.980Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T22:28:31.416Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T22:28:31.828Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T22:28:31.829Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T22:28:31.829Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T22:28:40.815Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:28:40.843Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:28:40.900Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:28:40.901Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:29:23.613Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-01T22:29:26.422Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-01T22:29:27.777Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-01T22:29:27.779Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-01T22:29:28.894Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-01T22:29:30.293Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-01T22:29:36.012Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-01T22:29:37.095Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-01T22:29:37.952Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-01T22:29:38.774Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-01T22:29:39.472Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-01T22:29:40.212Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-01T22:29:41.417Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-01T22:29:42.505Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-01T22:29:43.507Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-01T22:29:44.457Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-01T22:29:44.953Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-01T22:29:44.954Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-01T22:29:44.960Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-01T22:29:45.120Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-01T22:29:45.777Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-01T22:29:46.850Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-01T22:29:47.352Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-01T22:29:48.045Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-01T22:29:49.055Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-01T22:29:51.031Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-01T22:29:52.826Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-01T22:29:52.832Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-01T22:29:54.213Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:29:54.416Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-01T22:29:55.734Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-01T22:29:56.498Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-01T22:29:56.808Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-01T22:29:57.532Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-01T22:29:58.533Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 035f6149-0ad5-cb1c-e524-a2c0124098ab and 0dec07f2-b69b-450b-f21a-0579f6a937de
+2026-04-01T22:29:58.680Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-01T22:30:00.752Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-01T22:30:08.347Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:30:08.517Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:30:08.697Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:30:08.698Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-01T22:30:08.969Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-01T22:30:11.234Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-01T22:30:12.588Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-01T22:30:13.148Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-01T22:30:13.651Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-01T22:30:14.313Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-01T22:30:14.948Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-01T22:30:14.948Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-01T22:30:14.949Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-01T22:30:21.708Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-01T22:30:21.737Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-01T22:30:21.794Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-01T22:30:21.795Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-28T07:29:53.756Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-04-28T07:30:01.160Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-04-28T07:30:04.357Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-04-28T07:30:04.396Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-04-28T07:30:06.107Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-04-28T07:30:06.487Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-04-28T07:30:07.875Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-04-28T07:30:08.313Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-04-28T07:30:09.374Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-04-28T07:30:10.488Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-04-28T07:30:11.683Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-04-28T07:30:12.569Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-04-28T07:30:14.022Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-04-28T07:30:14.996Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-04-28T07:30:16.073Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-04-28T07:30:17.354Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-04-28T07:30:17.998Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-04-28T07:30:18.710Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-04-28T07:30:19.682Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-04-28T07:30:20.397Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-04-28T07:30:21.154Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-04-28T07:30:22.160Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-04-28T07:30:23.323Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-04-28T07:30:23.328Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-04-28T07:30:23.344Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-04-28T07:30:31.794Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-04-28T07:30:32.453Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-04-28T07:30:32.460Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-04-28T07:30:33.312Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-04-28T07:30:33.327Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-28T07:30:34.245Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-04-28T07:30:34.748Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-04-28T07:30:34.811Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-04-28T07:30:34.980Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-04-28T07:30:35.388Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-04-28T07:30:35.783Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-04-28T07:30:36.451Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: 6d84e558-93bf-976a-87d5-69c9424914ee and 97044f53-75c8-b589-9eac-ae33e19b26ab
+2026-04-28T07:30:37.145Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-04-28T07:30:38.718Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-04-28T07:30:39.476Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-04-28T07:30:39.813Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-04-28T07:30:40.212Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-04-28T07:30:40.615Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-04-28T07:30:40.995Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-04-28T07:30:40.996Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-04-28T07:30:40.998Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-04-28T07:30:45.678Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-28T07:30:45.702Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-28T07:30:45.740Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-28T07:30:45.742Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-04-28T07:30:54.448Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-04-28T07:30:54.478Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-04-28T07:30:54.522Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-04-28T07:30:54.524Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:50:54.718Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-15T17:50:59.963Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-15T17:51:01.062Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-15T17:51:01.064Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-15T17:51:02.015Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-15T17:51:03.049Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-05-15T17:51:03.859Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-15T17:51:04.489Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-15T17:51:04.971Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-15T17:51:05.499Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-15T17:51:05.935Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-15T17:51:06.382Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-15T17:51:06.813Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-15T17:51:07.259Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-15T17:51:07.774Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-15T17:51:08.259Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-15T17:51:08.686Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-15T17:51:09.115Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-15T17:51:09.536Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-15T17:51:09.979Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-15T17:51:10.450Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-15T17:51:10.899Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-15T17:51:11.366Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-15T17:51:14.940Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-15T17:51:15.650Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-05-15T17:51:15.657Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-05-15T17:51:16.484Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:51:17.670Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-05-15T17:51:17.672Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-05-15T17:51:17.679Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-05-15T17:51:17.895Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:51:19.149Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-15T17:51:19.213Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: b3a79217-a1f1-7e86-b4b7-3cafd6badbab and 1fd62da2-7cb1-ded0-805c-205534503356
+2026-05-15T17:51:20.857Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-15T17:51:21.653Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-05-15T17:51:22.068Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-05-15T17:51:22.515Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-05-15T17:51:22.937Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-05-15T17:51:23.425Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-05-15T17:51:24.229Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:51:24.267Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:51:24.333Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:51:24.333Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:51:25.098Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-05-15T17:51:26.032Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-05-15T17:51:26.399Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-05-15T17:51:26.832Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-05-15T17:51:27.253Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-05-15T17:51:27.668Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-05-15T17:51:27.670Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-05-15T17:51:27.671Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-05-15T17:51:34.269Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:51:34.291Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:51:34.347Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:51:34.348Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:54:09.187Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-15T17:54:12.067Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-15T17:54:13.246Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-15T17:54:13.247Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-15T17:54:14.430Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-15T17:54:15.152Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-05-15T17:54:15.457Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-15T17:54:16.104Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-15T17:54:16.744Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-15T17:54:17.371Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-15T17:54:17.896Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-15T17:54:18.327Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-15T17:54:18.806Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-15T17:54:19.250Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-15T17:54:19.668Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-15T17:54:20.134Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-15T17:54:20.668Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-15T17:54:21.167Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-15T17:54:21.585Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-15T17:54:22.095Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-15T17:54:22.602Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-15T17:54:23.187Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-15T17:54:23.670Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-15T17:54:27.462Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-15T17:54:28.295Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-05-15T17:54:28.299Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-05-15T17:54:29.022Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-15T17:54:29.127Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:54:29.905Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-05-15T17:54:29.907Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-05-15T17:54:29.913Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-05-15T17:54:29.954Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-05-15T17:54:30.510Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-05-15T17:54:30.602Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:54:30.902Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-05-15T17:54:31.334Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-05-15T17:54:31.873Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-15T17:54:32.018Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: fe95baf6-a61c-d081-88b8-4dc7e2a2d80c and caf070e0-155b-263a-e15d-78221a99efbe
+2026-05-15T17:54:33.876Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-05-15T17:54:35.226Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-05-15T17:54:36.197Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-05-15T17:54:36.597Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-05-15T17:54:36.919Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:54:36.951Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:54:37.013Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:54:37.014Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:54:37.095Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-05-15T17:54:37.606Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-05-15T17:54:38.125Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-05-15T17:54:38.126Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-05-15T17:54:38.127Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-05-15T17:54:47.448Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:54:47.496Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:54:47.608Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:54:47.610Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:55:20.730Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-15T17:55:22.460Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-15T17:55:23.371Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-15T17:55:23.372Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-15T17:55:24.347Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-15T17:55:24.353Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: clientDelay button | Error: locator.click: Target page, context or browser has been closed
+2026-05-15T17:56:35.707Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-15T17:56:38.076Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-15T17:56:39.087Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-15T17:56:39.088Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-15T17:56:40.151Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-15T17:56:40.770Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-05-15T17:56:41.851Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-15T17:56:42.313Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-15T17:56:42.725Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-15T17:56:43.139Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-15T17:56:43.601Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-15T17:56:44.129Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-15T17:56:44.633Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-15T17:56:45.104Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-15T17:56:45.539Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-15T17:56:45.992Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-15T17:56:46.480Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-15T17:56:46.927Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-15T17:56:47.433Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-15T17:56:47.974Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-15T17:56:48.403Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-15T17:56:48.931Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-15T17:56:49.403Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-15T17:56:52.976Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-15T17:56:53.686Z [INFO] [verify_dynamicID.test.ts:12]: Starting dynamic ID flow
+2026-05-15T17:56:53.691Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id link on dashboard
+2026-05-15T17:56:54.391Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:56:55.685Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-05-15T17:56:55.686Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-05-15T17:56:55.693Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-05-15T17:56:55.723Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: dynamic id button
+2026-05-15T17:56:56.992Z [INFO] [verify_dynamicID.test.ts:19]: Dynamic IDs captured: dd75ce31-e6a0-089a-0582-9bf6fbce0533 and d4e2637a-4e4d-7e97-1998-b3a2a9e5f6c8
+2026-05-15T17:56:58.192Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-15T17:56:59.101Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-15T17:56:59.784Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-05-15T17:56:59.897Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-05-15T17:57:00.259Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-05-15T17:57:00.694Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-05-15T17:57:01.245Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-05-15T17:57:01.748Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-05-15T17:57:02.755Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-05-15T17:57:03.222Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-05-15T17:57:03.619Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-05-15T17:57:04.167Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-05-15T17:57:04.670Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-05-15T17:57:04.671Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-05-15T17:57:04.671Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-05-15T17:57:06.225Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:57:06.254Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:57:06.314Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:57:06.314Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-15T17:57:16.103Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-15T17:57:16.143Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-15T17:57:16.208Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-15T17:57:16.209Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-18T05:13:50.497Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-18T05:13:54.395Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-18T05:13:55.922Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-18T05:13:55.936Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-18T05:13:57.167Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-18T05:13:58.140Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-05-18T05:13:58.851Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-18T05:13:59.606Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-18T05:14:00.372Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-18T05:14:01.213Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-18T05:14:01.834Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-18T05:14:02.694Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-18T05:14:03.240Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-18T05:14:03.848Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-18T05:14:04.325Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-18T05:14:04.849Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-18T05:14:06.562Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-18T05:14:09.097Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-18T05:14:12.259Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-18T05:14:23.271Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Waiting for failed: Awaiting for response text from client | Error: locator.waitFor: Timeout 20000ms exceeded.
+Call log:
+[2m  - waiting for locator('.bg-success') to be visible[22m
+
+2026-05-18T05:14:36.814Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-18T05:14:38.398Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-18T05:14:40.100Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-18T05:14:42.050Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-18T05:15:21.113Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-18T05:15:28.456Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-18T05:15:29.340Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-18T05:15:30.246Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-18T05:15:30.757Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-18T05:15:31.659Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-18T05:15:32.087Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-18T05:15:32.552Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-18T05:15:33.253Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-18T05:15:33.878Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-18T05:15:34.885Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-18T05:15:35.446Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-18T05:15:36.323Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-18T05:15:37.386Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-18T05:15:37.801Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-18T05:15:38.372Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-18T05:15:38.959Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-18T05:15:39.656Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-18T05:15:47.018Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-18T05:15:56.070Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-18T05:15:56.311Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-18T05:15:58.060Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Prompt button
+2026-05-18T05:16:01.398Z [INFO] [verify_clientSideDelay.test.ts:7]: Starting client side delay flow
+2026-05-18T05:16:01.400Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: Client delay button
+2026-05-18T05:16:04.647Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: confirm button
+2026-05-18T05:16:05.185Z [INFO] [uiActions.ts:28]: [verify alerts] Clicking: Alert button
+2026-05-18T05:16:05.455Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: clientDelay button
+2026-05-18T05:16:06.021Z [INFO] [VerifyAlerts.test.ts:14]: Completed alerts flow
+2026-05-18T05:16:06.293Z [INFO] [uiActions.ts:85]: [verifying the client Side delay] Waiting for Awaiting for response text from client to be visisble
+2026-05-18T05:16:08.867Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-18T05:16:24.221Z [INFO] [uiActions.ts:70]: [verifying the client Side delay] Text from client reply: Data calculated on the client side.
+2026-05-18T05:16:24.271Z [INFO] [ClientSideDelayPage.ts:24]: Returned: Data calculated on the client side.
+2026-05-18T05:16:24.501Z [INFO] [verify_clientSideDelay.test.ts:11]: Client side delay response: Data calculated on the client side.
+2026-05-18T05:16:25.522Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-05-18T05:16:30.074Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-18T05:16:34.489Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-05-18T05:16:35.329Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-05-18T05:16:35.695Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-05-18T05:16:36.097Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-05-18T05:16:36.557Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-05-18T05:16:36.981Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-05-18T05:16:36.981Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-05-18T05:16:36.982Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-05-18T05:16:49.951Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-18T05:16:49.996Z [INFO] [shopcart.ts:44]: Product count on page: 16
+2026-05-18T05:16:50.089Z [DEBUG] [shopcart.ts:46]: Product titles: ["Men's Tech Shell Full-Zip","Anvil L/S Crew Neck - Grey","Green Flex Fleece Zip Hoodie","Android Nylon Packable Jacket","YouTube Ultimate Hooded Sweatshirt","Grey Heather Fleece Zip Hoodie","Vastrm Hoodie","Recycled Plastic Bottle Hoodie - Green","Rowan Pullover Hood","Men's Voyage Fleece Jacket","Eco-Jersey Chrome Zip Up Hoodie","Android Colorblock Hooded Pullover","Tri-blend Full-Zip Hoodie","Fleece Full-Zip Hoodie","Jacquard-Knit Full-Zip Fleece","YouTube Unisex Flex Fleece Zip Hoodie"]
+2026-05-18T05:16:50.089Z [INFO] [shopcart.ts:50]: Opening product: Android Nylon Packable Jacket
+2026-05-18T05:16:53.044Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-18T05:17:18.288Z [INFO] [verifyModalclick.test.ts:13]: Product grid visible: true
+2026-05-18T05:17:18.921Z [INFO] [shopcart.ts:44]: Product count on page: 10
+2026-05-18T05:17:19.796Z [DEBUG] [shopcart.ts:46]: Product titles: ["","","","","","","","","",""]
+2026-05-18T05:17:32.578Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:34:36.770Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-20T19:34:56.552Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-20T19:34:56.846Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:34:57.673Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-20T19:34:58.347Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-20T19:34:59.232Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-20T19:35:00.428Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-20T19:35:01.322Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-20T19:35:01.931Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-20T19:35:02.875Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-20T19:35:03.624Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-20T19:35:04.636Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-20T19:35:05.488Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-20T19:35:06.796Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-20T19:35:07.474Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-20T19:35:08.647Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-20T19:35:10.152Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-20T19:35:10.722Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-20T19:35:12.893Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-20T19:35:28.638Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:35:33.124Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:36:00.874Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:36:05.369Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:36:20.453Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-20T19:36:46.402Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:36:59.159Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:37:06.846Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-20T19:37:19.757Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-20T19:37:20.949Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-05-20T19:37:28.700Z [INFO] [uiActions.ts:40]: [verify checked] Filling name entered with: hey-sai
+2026-05-20T19:37:32.612Z [INFO] [uiActions.ts:40]: [verify checked] Filling password with: 112233
+2026-05-20T19:37:33.952Z [INFO] [uiActions.ts:52]: [verify checked] Checking: milk
+2026-05-20T19:37:35.526Z [INFO] [uiActions.ts:52]: [verify checked] Checking: coffe
+2026-05-20T19:37:37.328Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-05-20T19:37:38.992Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-05-20T19:37:39.014Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-05-20T19:37:39.058Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-05-20T19:37:47.311Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:43:26.731Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-05-20T19:43:42.087Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-05-20T19:43:43.057Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-05-20T19:43:44.261Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-05-20T19:43:45.596Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-05-20T19:43:46.365Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-05-20T19:43:47.779Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-05-20T19:43:49.534Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-05-20T19:43:49.898Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:43:50.558Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-05-20T19:43:51.716Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-05-20T19:43:53.139Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-05-20T19:43:53.752Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-05-20T19:43:54.663Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-05-20T19:43:55.538Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-05-20T19:43:56.448Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-05-20T19:43:58.231Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-05-20T19:43:59.174Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-05-20T19:44:00.676Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-05-20T19:44:12.389Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:44:25.245Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:44:31.110Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-05-20T19:44:49.145Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 40000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:44:54.315Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-05-20T19:44:57.611Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-05-20T19:45:06.081Z [ERROR] [uiActions.ts:96]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:45:06.302Z [ERROR] [uiActions.ts:96]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-05-20T19:45:14.426Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-20T19:45:24.235Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
