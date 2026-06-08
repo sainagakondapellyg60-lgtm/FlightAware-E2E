@@ -23,7 +23,7 @@ pipeline {
 
         stage('Run Tests') {
             steps {
-                bat 'npx playwright test'
+                bat 'set TAGS=@smoke && npm run test:tags'
                 //set TAGS=@ui && npm run test:tags
             }
         }

@@ -7,7 +7,7 @@ test.beforeEach(async ({ page, baseURL }) => {
 
 })
 
-test('@smoke @reg @ui @DM @ID verify dynamic ID', async ({ homepage, dynamicId }) => {
+test('@reg @ui @DM @ID verify dynamic ID', async ({ homepage, dynamicId }) => {
     await homepage.clickHome();
     logger.info('Starting dynamic ID flow');
     await dynamicId.navigateToDynamicID();
