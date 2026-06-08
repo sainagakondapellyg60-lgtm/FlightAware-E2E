@@ -29,9 +29,16 @@ pipeline {
         }
     }
 
-    post {
-        always {
-            archiveArtifacts artifacts: '**/*.log', allowEmptyArchive: true
-        }
+   post {
+    always {
+        archiveArtifacts artifacts: 'logs/**/*', allowEmptyArchive: true
+
+        archiveArtifacts artifacts: 'playwright-report/**/*', allowEmptyArchive: true
+
+        archiveArtifacts artifacts: 'screenshots/**/*', allowEmptyArchive: true
+
+        archiveArtifacts artifacts: 'allure-report/**/*', allowEmptyArchive: true
+        archiveArtifacts artifacts: 'allure-results/**/*', allowEmptyArchive: true
     }
+}
 }
