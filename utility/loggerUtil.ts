@@ -8,6 +8,13 @@ export type TestLogger = {
   warn: (message: string) => void;
   error: (message: string) => void;
 };
+const RUN_FOLDER = new Date()
+  .toLocaleString('sv-SE', {
+    timeZone: 'Asia/Kolkata'
+  })
+  .slice(0, 10)
+  .replace(' ', '_')
+  .replace(/:/g, '-');
 
 const LOG_ROOT = 'logs';
 
@@ -46,10 +53,12 @@ const getSharedLogPath = () => {
 };
 
 const getPerTestLogPath = (testTitle: string) => {
-  const now = new Date();
-  const datedDir = path.join(LOG_ROOT,  `${getDateFolder(now)}_${getTimeStamp(now)}`);
-  ensureDir(datedDir);
-  return path.join(datedDir, `${sanitizeSegment(testTitle)}.log`);
+  const runDir = path.join(
+  LOG_ROOT,
+  RUN_FOLDER
+);
+ensureDir(runDir);
+  return path.join(runDir, `${sanitizeSegment(testTitle)}.log`);
 };
 
 const buildLogger = (testTitle?: string) => {

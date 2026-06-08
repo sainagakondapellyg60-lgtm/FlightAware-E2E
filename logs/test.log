@@ -1895,3 +1895,228 @@ Call log:
 2026-06-08T18:43:53.516Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
 2026-06-08T18:43:54.207Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
 2026-06-08T18:43:56.145Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T19:10:34.777Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-06-08T19:10:38.237Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-06-08T19:10:38.363Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T19:10:41.098Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-06-08T19:10:41.697Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-06-08T19:10:42.339Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-06-08T19:10:42.749Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-06-08T19:10:43.148Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-06-08T19:10:43.625Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-06-08T19:10:44.148Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-06-08T19:10:44.514Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T19:10:45.071Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-06-08T19:10:45.535Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-06-08T19:11:23.297Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-06-08T19:11:25.560Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-06-08T19:11:26.065Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T19:11:30.368Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-06-08T19:11:30.861Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-06-08T19:11:31.430Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-06-08T19:11:31.871Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-06-08T19:11:32.310Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T19:11:32.340Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-06-08T19:11:32.868Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-06-08T19:11:33.439Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-06-08T19:11:33.825Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-06-08T19:11:34.432Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-06-08T19:11:34.843Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-06-08T19:11:35.754Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-06-08T19:11:36.147Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-06-08T19:11:36.465Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T19:11:36.682Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-06-08T19:11:37.122Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T19:11:37.393Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-06-08T19:11:38.281Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-06-08T19:11:39.266Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-06-08T19:11:39.921Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-06-08T19:11:40.417Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-06-08T19:11:45.800Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T19:11:48.836Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T19:11:55.565Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T19:12:17.083Z [ERROR] [uiActions.ts:112]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:12:28.395Z [ERROR] [uiActions.ts:112]: [Search the flights between two airports] Click failed: Search Flights Button | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' }).last()[22m
+[2m    - locator resolved to <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+[2m    - element is visible, enabled and stable[22m
+[2m    - scrolling into view if needed[22m
+
+2026-06-08T19:12:28.795Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-06-08T19:12:52.417Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-06-08T19:13:12.356Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-06-08T19:13:15.319Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-06-08T19:13:17.959Z [ERROR] [uiActions.ts:112]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:13:18.157Z [INFO] [uiActions.ts:43]: [verify checked] Filling name entered with: hey-sai
+2026-06-08T19:13:19.823Z [INFO] [uiActions.ts:43]: [verify checked] Filling password with: 112233
+2026-06-08T19:13:20.294Z [INFO] [uiActions.ts:56]: [verify checked] Checking: milk
+2026-06-08T19:13:21.228Z [INFO] [uiActions.ts:56]: [verify checked] Checking: coffe
+2026-06-08T19:13:22.821Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-06-08T19:13:23.664Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-06-08T19:13:23.665Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-06-08T19:13:23.666Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-06-08T19:37:55.645Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-06-08T19:38:09.012Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-06-08T19:38:14.774Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-06-08T19:38:16.234Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-06-08T19:38:14.997Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T19:38:39.007Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-06-08T19:38:41.357Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-06-08T19:38:41.210Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T19:38:43.997Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-06-08T19:38:49.191Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-06-08T19:38:52.267Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-06-08T19:38:54.905Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-06-08T19:38:56.873Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-06-08T19:38:56.966Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T19:38:58.088Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T19:38:59.931Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-06-08T19:39:02.438Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-06-08T19:39:16.209Z [ERROR] [uiActions.ts:112]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:39:40.278Z [ERROR] [uiActions.ts:112]: [Search the flights between two airports] Fill failed: Destination Input | Error: locator.clear: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByPlaceholder('e.g. KLAX or Los Angeles')[22m
+
+2026-06-08T19:40:05.615Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-06-08T19:40:07.055Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-06-08T19:40:25.221Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-06-08T19:40:36.296Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-06-08T19:40:51.637Z [INFO] [uiActions.ts:43]: [verify checked] Filling name entered with: hey-sai
+2026-06-08T19:40:54.499Z [ERROR] [uiActions.ts:112]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:40:54.527Z [INFO] [uiActions.ts:43]: [verify checked] Filling password with: 112233
+2026-06-08T19:40:55.028Z [INFO] [uiActions.ts:56]: [verify checked] Checking: milk
+2026-06-08T19:40:55.587Z [INFO] [uiActions.ts:56]: [verify checked] Checking: coffe
+2026-06-08T19:40:56.129Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-06-08T19:40:56.558Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-06-08T19:40:56.559Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-06-08T19:40:56.559Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-06-08T19:43:03.145Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-06-08T19:43:31.109Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-06-08T19:43:33.374Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-06-08T19:43:35.065Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-06-08T19:43:36.500Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-06-08T19:43:36.562Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-06-08T19:43:38.095Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-06-08T19:43:36.926Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T19:43:38.676Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-06-08T19:43:39.545Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-06-08T19:43:40.914Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-06-08T19:43:41.817Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-06-08T19:43:42.724Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-06-08T19:43:44.105Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T19:43:44.351Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-06-08T19:43:45.129Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-06-08T19:43:47.092Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-06-08T19:43:48.126Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-06-08T19:43:48.946Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-06-08T19:43:49.909Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-06-08T19:43:50.848Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-06-08T19:43:51.515Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-06-08T19:43:53.126Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T19:44:00.443Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T19:44:31.238Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T19:44:33.604Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T19:44:38.236Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T19:44:44.322Z [ERROR] [uiActions.ts:112]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test ended.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:44:50.398Z [ERROR] [uiActions.ts:112]: [Search the flights between two airports] Click failed: Search Flights Button | Error: locator.click: Test ended.
+Browser logs:
+
+<launching> C:\Users\saina\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\saina\AppData\Local\Temp\playwright_chromiumdev_profile-gKMos2 --remote-debugging-pipe --no-startup-window
+<launched> pid=18064
+[pid=18064][err] [18064:11360:0609/011418.729:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+[pid=18064][err] [18064:11360:0609/011446.025:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+[pid=18064] <gracefully close start>
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' }).last()[22m
+[2m    - waiting for" https://www.flightaware.com/live/findflight?origin=VOHS&destination=VOBL" navigation to finish...[22m
+[2m    - navigated to "https://www.flightaware.com/live/findflight?origin=VOHS&destination=VOBL"[22m
+
+2026-06-08T19:46:04.717Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-06-08T19:47:50.970Z [ERROR] [uiActions.ts:112]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test ended.
+Browser logs:
+
+<launching> C:\Users\saina\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-client-side-phishing-detection --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,BoundaryEventDispatchTracksNodeRemoval,DestroyProfileOnBrowserClose,DialMediaRouteProvider,GlobalMediaControls,HttpsUpgrades,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,Translate,AutoDeElevate,RenderDocument,OptimizationHints --enable-features=CDPScreenshotNewSurface --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --export-tagged-pdf --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --edge-skip-compat-layer-relaunch --enable-automation --disable-infobars --disable-search-engine-choice-screen --disable-sync --enable-unsafe-swiftshader --no-sandbox --start-maximized --user-data-dir=C:\Users\saina\AppData\Local\Temp\playwright_chromiumdev_profile-UOyOJG --remote-debugging-pipe --no-startup-window
+<launched> pid=27140
+[pid=27140][err] [27140:19468:0609/011616.572:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+[pid=27140][err] [27140:19468:0609/011637.625:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+[pid=27140][err] [27140:19468:0609/011720.166:ERROR:google_apis\gcm\engine\registration_request.cc:290] Registration response error message: DEPRECATED_ENDPOINT
+[pid=27140] <gracefully close start>
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:47:57.451Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-06-08T19:48:16.896Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-06-08T19:48:22.203Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-06-08T19:48:28.218Z [INFO] [uiActions.ts:43]: [verify checked] Filling name entered with: hey-sai
+2026-06-08T19:48:30.122Z [INFO] [uiActions.ts:43]: [verify checked] Filling password with: 112233
+2026-06-08T19:48:31.089Z [INFO] [uiActions.ts:56]: [verify checked] Checking: milk
+2026-06-08T19:48:33.088Z [INFO] [uiActions.ts:56]: [verify checked] Checking: coffe
+2026-06-08T19:48:34.938Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-06-08T19:48:35.826Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-06-08T19:48:35.839Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-06-08T19:48:35.871Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-06-08T19:51:45.080Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-06-08T19:51:54.842Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-06-08T19:51:54.123Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T19:51:56.345Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-06-08T19:51:56.953Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-06-08T19:51:58.422Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-06-08T19:51:59.173Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T19:51:59.375Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-06-08T19:52:01.526Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-06-08T19:52:02.988Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-06-08T19:52:05.103Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-06-08T19:52:06.860Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-06-08T19:52:07.475Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T19:52:08.282Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-06-08T19:52:09.058Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T19:52:11.105Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-06-08T19:52:12.442Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-06-08T19:52:13.263Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-06-08T19:52:15.242Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-06-08T19:52:17.819Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-06-08T19:52:18.654Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-06-08T19:52:21.294Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-06-08T19:52:22.420Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2025 
+2026-06-08T19:52:23.282Z [INFO] [verify_DatePicker.test.ts:27]: Selected date value: Feb 27, 2025
+2026-06-08T19:52:40.718Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T19:52:41.593Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T19:52:44.455Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T19:52:55.711Z [ERROR] [uiActions.ts:112]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:53:52.588Z [INFO] [uiActions.ts:28]: [verify dynamic ID] Clicking: homepage link
+2026-06-08T19:54:19.151Z [INFO] [VerifyAlerts.test.ts:7]: Starting alerts flow
+2026-06-08T19:54:53.478Z [ERROR] [uiActions.ts:112]: [verify dynamic ID] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+
+2026-06-08T19:55:25.634Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-06-08T19:55:29.637Z [INFO] [uiActions.ts:28]: [verify checked] Clicking: formButton
+2026-06-08T19:55:34.067Z [INFO] [uiActions.ts:43]: [verify checked] Filling name entered with: hey-sai
+2026-06-08T19:55:35.124Z [INFO] [uiActions.ts:43]: [verify checked] Filling password with: 112233
+2026-06-08T19:55:35.678Z [INFO] [uiActions.ts:56]: [verify checked] Checking: milk
+2026-06-08T19:55:36.315Z [INFO] [uiActions.ts:56]: [verify checked] Checking: coffe
+2026-06-08T19:55:37.075Z [INFO] [verifyChecked.test.ts:12]: Checked values: [true,true]
+2026-06-08T19:55:37.624Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
+2026-06-08T19:55:37.627Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
+2026-06-08T19:55:37.633Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully

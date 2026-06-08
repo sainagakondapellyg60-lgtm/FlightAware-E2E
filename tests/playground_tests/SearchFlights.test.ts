@@ -8,7 +8,7 @@ test.describe('Search Flights', () => {
 
     })
 
-    test('@ui Search the flights between two airports', async ({ findFlight, flightawareHomepage }) => {
+    test('@smoke @ui Search the flights between two airports', async ({ findFlight, flightawareHomepage }) => {
         await findFlight.navigateToFindFlightDashboard();
         await findFlight.enterOrigin('VOHS');
         await findFlight.enterDestination('VOBL');
