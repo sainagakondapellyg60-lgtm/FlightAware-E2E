@@ -1,0 +1,7 @@
+2026-06-05T17:28:50.094Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-06-05T17:28:55.222Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-06-05T17:29:00.244Z [INFO] [uiActions.ts:44]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-06-05T17:29:01.084Z [INFO] [uiActions.ts:92]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T17:29:07.770Z [INFO] [uiActions.ts:44]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-06-05T17:29:08.283Z [INFO] [uiActions.ts:92]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T17:29:10.399Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button

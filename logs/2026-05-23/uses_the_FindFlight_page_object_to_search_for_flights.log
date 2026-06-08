@@ -1,0 +1,54 @@
+2026-05-23T12:05:37.300Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:05:41.191Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:05:46.835Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:05:52.605Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:05:55.134Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:05:57.116Z [ERROR] [uiActions.ts:96]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:06:15.031Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:06:19.175Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:06:25.015Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:06:28.814Z [ERROR] [uiActions.ts:96]: [uses the FindFlight page object to search for flights] Fill failed: Destination Input | Error: locator.clear: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('e.g. KLAX or Los Angeles')[22m
+
+2026-05-23T12:56:04.046Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:56:06.498Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:56:20.248Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:56:21.335Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:56:27.100Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:56:28.390Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:56:32.547Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:56:33.648Z [ERROR] [uiActions.ts:108]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:56:57.600Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:57:02.909Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:57:06.806Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:57:07.314Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:57:10.583Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:57:20.668Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:57:26.480Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:57:29.520Z [ERROR] [uiActions.ts:108]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:57:46.028Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:57:51.406Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:57:57.320Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:58:00.863Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:58:05.022Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:58:09.073Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:58:10.924Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button

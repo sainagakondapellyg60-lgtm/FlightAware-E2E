@@ -26,10 +26,11 @@ const sanitizeSegment = (value: string) =>
     .replace(/_+/g, '_')
     .slice(0, 80) || 'test';
 
-const getDateFolder = (date = new Date()) => date.toISOString().slice(0, 10);
+const getDateFolder = (date = new Date()) =>
+  date.toLocaleString('sv-SE', { timeZone: 'Asia/Kolkata' }).split(' ')[0];
 
 const getTimeStamp = (date = new Date()) =>
-  date.toISOString().split('T')[1].replace(/[:.]/g, '-');
+  date.toLocaleString('sv-SE', { timeZone: 'Asia/Kolkata' }).split(' ')[1].replace(/[:.]/g, '-').replace(/Z$/, '');
 
 const createLogFormat = () =>
   winston.format.combine(
@@ -46,7 +47,7 @@ const getSharedLogPath = () => {
 
 const getPerTestLogPath = (testTitle: string) => {
   const now = new Date();
-  const datedDir = path.join(LOG_ROOT, getDateFolder(now));
+  const datedDir = path.join(LOG_ROOT,  `${getDateFolder(now)}_${getTimeStamp(now)}`);
   ensureDir(datedDir);
   return path.join(datedDir, `${sanitizeSegment(testTitle)}.log`);
 };

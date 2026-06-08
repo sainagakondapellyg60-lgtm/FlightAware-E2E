@@ -1722,3 +1722,176 @@ Call log:
 
 2026-05-20T19:45:14.426Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
 2026-05-20T19:45:24.235Z [INFO] [verifyChecked.test.ts:7]: Navigating to URL
+2026-05-23T12:05:37.300Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:05:41.191Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:05:46.835Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:05:52.605Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:05:55.134Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:05:57.116Z [ERROR] [uiActions.ts:96]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:06:15.031Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:06:19.175Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:06:25.015Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:06:28.814Z [ERROR] [uiActions.ts:96]: [uses the FindFlight page object to search for flights] Fill failed: Destination Input | Error: locator.clear: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('e.g. KLAX or Los Angeles')[22m
+
+2026-05-23T12:56:04.046Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:56:06.498Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:56:20.248Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:56:21.335Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:56:27.100Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:56:28.390Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:56:32.547Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:56:33.648Z [ERROR] [uiActions.ts:108]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:56:57.600Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:57:02.909Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:57:06.806Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:57:07.314Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:57:10.583Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:57:20.668Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:57:26.480Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-05-23T12:57:29.520Z [ERROR] [uiActions.ts:108]: [uses the FindFlight page object to search for flights] Click failed: Search Flights Button | Error: locator.click: Error: strict mode violation: getByRole('img', { name: 'Submit Search' }) resolved to 2 elements:
+    1) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#headerSearchForm').getByRole('button', { name: 'Submit Search' })
+    2) <img alt="Submit Search" src="https://www.flightaware.com/images/icons/searchIcon-white.svg"/> aka locator('#findflightForm').getByRole('button', { name: 'Submit Search' })
+
+Call log:
+[2m  - waiting for getByRole('img', { name: 'Submit Search' })[22m
+
+2026-05-23T12:57:46.028Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-05-23T12:57:51.406Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-05-23T12:57:57.320Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-05-23T12:58:00.863Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-05-23T12:58:05.022Z [INFO] [uiActions.ts:40]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-05-23T12:58:09.073Z [INFO] [uiActions.ts:95]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-05-23T12:58:10.924Z [INFO] [uiActions.ts:28]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-06-05T17:28:50.094Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search Input
+2026-06-05T17:28:55.222Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search by route
+2026-06-05T17:29:00.244Z [INFO] [uiActions.ts:44]: [uses the FindFlight page object to search for flights] Filling Origin Input with: VOHS
+2026-06-05T17:29:01.084Z [INFO] [uiActions.ts:92]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T17:29:07.770Z [INFO] [uiActions.ts:44]: [uses the FindFlight page object to search for flights] Filling Destination Input with: VOMM
+2026-06-05T17:29:08.283Z [INFO] [uiActions.ts:92]: [uses the FindFlight page object to search for flights] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T17:29:10.399Z [INFO] [uiActions.ts:33]: [uses the FindFlight page object to search for flights] Clicking: Search Flights Button
+2026-06-05T17:55:02.863Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-05T17:55:04.927Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-05T17:55:16.895Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-05T17:55:18.992Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T17:55:22.342Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-05T17:55:24.598Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T17:55:26.261Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-05T18:00:10.151Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-05T18:00:13.300Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-05T18:00:18.212Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-05T18:00:22.324Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T18:00:26.618Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-05T18:00:27.253Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T18:00:31.007Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-05T18:02:31.244Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-05T18:02:44.409Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-05T18:02:47.850Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-05T18:02:48.324Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T18:02:52.242Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-05T18:02:53.231Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T18:03:02.413Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-05T18:03:26.944Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-05T18:03:39.007Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-05T18:03:51.891Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-05T18:03:54.379Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-05T18:03:59.889Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-05T18:04:01.288Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-05T18:04:02.950Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T17:41:28.067Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T17:41:32.404Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T17:41:46.837Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T17:41:48.918Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T17:41:56.204Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T17:41:59.372Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T17:42:00.553Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T17:42:26.860Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T17:42:39.104Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T17:42:44.414Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T17:42:44.999Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T17:42:52.312Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T17:42:52.743Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T17:42:54.028Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T17:44:46.022Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T17:44:47.613Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T17:44:55.514Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T17:44:59.380Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T17:45:07.119Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T17:45:10.280Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T17:45:12.263Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T17:46:05.536Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T17:46:15.764Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T17:46:27.387Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T17:46:30.636Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T17:46:38.197Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T17:46:42.744Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T17:46:47.753Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T17:49:04.247Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T17:49:08.900Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T17:49:14.534Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T17:49:18.829Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T17:49:21.288Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T17:49:22.110Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T17:49:23.268Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:03:16.788Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:03:24.076Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:03:33.251Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:03:46.048Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:03:54.296Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:03:55.125Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:03:58.650Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:06:25.432Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:06:27.746Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:06:45.512Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:06:47.415Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:06:50.556Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:06:51.166Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:06:52.485Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:08:07.891Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:08:09.458Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:08:13.266Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:08:16.364Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:08:24.371Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:08:25.490Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:08:28.530Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:09:35.788Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:09:37.960Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:09:42.054Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:09:46.360Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:09:47.905Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:09:48.982Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:09:50.287Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:27:26.620Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:27:30.395Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:27:32.961Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:27:34.205Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:27:39.325Z [INFO] [uiActions.ts:44]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:27:40.015Z [INFO] [uiActions.ts:92]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:27:42.180Z [INFO] [uiActions.ts:33]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:31:42.433Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:31:46.918Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:31:50.197Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:31:51.980Z [INFO] [uiActions.ts:101]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:31:53.810Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:31:55.167Z [INFO] [uiActions.ts:101]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:31:56.007Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-06-08T18:43:36.215Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:43:40.030Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:43:44.056Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:43:49.757Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:43:53.516Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:43:54.207Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:43:56.145Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button

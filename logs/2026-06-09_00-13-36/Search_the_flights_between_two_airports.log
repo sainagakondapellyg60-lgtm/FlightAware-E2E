@@ -1,0 +1,7 @@
+2026-06-08T18:43:36.215Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-06-08T18:43:40.030Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-06-08T18:43:44.056Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-06-08T18:43:49.757Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-06-08T18:43:53.516Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-06-08T18:43:54.207Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-06-08T18:43:56.145Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button

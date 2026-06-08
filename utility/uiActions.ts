@@ -19,7 +19,7 @@ methods to handle assertions alone.
 
 */
 export class UIActions {
-    constructor( private page: Page,
+    constructor(private page: Page,
         private log: TestLogger = createTestLogger()) { }
 
     async click(locator: Locator, name: string) {
@@ -30,6 +30,9 @@ export class UIActions {
             } catch (error: any) {
                 await this.handleError(error, `Click failed: ${name}`);
             }
+        /*     await this.page.screenshot({
+            path: `screenshots/${name}.png`
+        }); */
         });
     }
 
@@ -43,6 +46,7 @@ export class UIActions {
             } catch (error: any) {
                 await this.handleError(error, `Fill failed: ${name}`);
             }
+       
         });
     }
 
@@ -88,6 +92,18 @@ export class UIActions {
                 await this.handleError(error, `Waiting for failed: ${name}`);
             }
         })
+    }
+    async DownArrow(name: string) {
+        await test.step(`Pressing ArrowDown on ${name}`, async () => {
+            try {
+                this.log.info(`Pressing ArrowDown on ${name}`);
+                await this.page.keyboard.press('ArrowDown');
+                //await this.page.mouse.dblclick(0,0);
+                  await this.page.keyboard.press('Enter');
+            } catch (error: any) {
+                await this.handleError(error, `ArrowDown failed: ${name}`);
+            }
+        });
     }
     /**
      *  Centralized Error Handler

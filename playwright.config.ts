@@ -16,10 +16,10 @@ console.log(`Base URL: ${process.env.TEST_URL}`+'\n'+`log Level:${process.env.LO
 
 const config = ({
   testDir: './tests',
-  retries: 1,
+  retries: 0,
   workers: 3,
   //overriding default 30sec timeout by playwright
-  timeout: 40 * 1000,
+  timeout: 50 * 1000,
   //for assertions timeout
   expect: {
     timeout: 40 * 1000,

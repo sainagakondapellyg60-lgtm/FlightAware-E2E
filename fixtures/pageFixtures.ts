@@ -1,5 +1,5 @@
 import { test as base } from './baseTest';
-import { alertsPage, DynamicID, clientSideDelayPage, HomepagePlayground,formFieldsPage } from 'pageobjects_uiPlayground';
+import { alertsPage, DynamicID, clientSideDelayPage, HomepagePlayground,formFieldsPage, FindFlight,FlightwareHomepage} from 'pageobjects_uiPlayground';
 
 export type PageObjectFixtures = {
     homepage: HomepagePlayground;
@@ -7,6 +7,8 @@ export type PageObjectFixtures = {
     dynamicId: DynamicID;
     clientsidedelay: clientSideDelayPage;
     formfield: formFieldsPage;
+    findFlight: FindFlight;
+    flightawareHomepage: FlightwareHomepage;
 };
 
 export type Pages = PageObjectFixtures;
@@ -31,8 +33,14 @@ export const test = base.extend<PageObjectFixtures & { pages: Pages }>({
     formfield: async ({ page, actions }, use) => {
         await use(new formFieldsPage(page, actions));
     },
-    pages: async ({ homepage, alerts, dynamicId, clientsidedelay,formfield }, use) => {
-        await use({ homepage, alerts, dynamicId, clientsidedelay, formfield });
+        findFlight: async ({ page, actions }, use) => {
+        await use(new FindFlight(page, actions));
+    },
+    flightawareHomepage: async ({ page, actions }, use) => {
+        await use(new FlightwareHomepage(page, actions));
+    },
+    pages: async ({ homepage, alerts, dynamicId, clientsidedelay,formfield, findFlight, flightawareHomepage }, use) => {
+        await use({ homepage, alerts, dynamicId, clientsidedelay, formfield, findFlight, flightawareHomepage });
     }
 });
 
