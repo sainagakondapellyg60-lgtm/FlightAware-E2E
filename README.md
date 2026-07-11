@@ -74,3 +74,12 @@ https://github.com/microsoft/playwright-cli
 
 # since scripts are given in pacakge.json run its key name
 set TAGS=@smoke && npm run test:tags --to run script in package.json
+
+## Run the code in jenkins
+ 1. Navigate to jenkins.war file location launch cmd
+ 2. Run the command "java -jar jenkins.war"
+ 3. Launch "http://localhost:8080" in browser
+ 4. Provide user name and password.
+  {jenkinds user name : sainaga - pwd: Sainaga@1997}
+
+  
