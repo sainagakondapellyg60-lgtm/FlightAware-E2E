@@ -2120,3 +2120,33 @@ Call log:
 2026-06-08T19:55:37.624Z [INFO] [verifyChecked.test.ts:14]: Unchecked values: [false]
 2026-06-08T19:55:37.627Z [WARN] [verifyChecked.test.ts:16]: Page loaded warn
 2026-06-08T19:55:37.633Z [DEBUG] [verifyChecked.test.ts:17]: Page loaded successfully
+2026-07-11T14:44:43.297Z [INFO] [verify_DatePicker.test.ts:8]: Selecting date: 27
+2026-07-11T14:45:04.446Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2026 
+2026-07-11T14:45:05.493Z [INFO] [uiActions.ts:28]: [verifying the client Side delay] Clicking: homepage link
+2026-07-11T14:45:03.988Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Input
+2026-07-11T14:45:08.807Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2026 
+2026-07-11T14:45:10.588Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search by route
+2026-07-11T14:45:11.795Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2026 
+2026-07-11T14:45:14.071Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2026 
+2026-07-11T14:45:19.592Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2026 
+2026-07-11T14:45:21.351Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  February 2026 
+2026-07-11T14:45:25.493Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  January 2026 
+2026-07-11T14:45:27.602Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  December 2025 
+2026-07-11T14:45:39.331Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  November 2025 
+2026-07-11T14:45:43.189Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  October 2025 
+2026-07-11T14:45:44.850Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  September 2025 
+2026-07-11T14:45:46.822Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  August 2025 
+2026-07-11T14:45:48.734Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  July 2025 
+2026-07-11T14:45:50.549Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  June 2025 
+2026-07-11T14:45:51.576Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  May 2025 
+2026-07-11T14:45:52.482Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  April 2025 
+2026-07-11T14:45:53.395Z [DEBUG] [verify_DatePicker.test.ts:15]: Calendar heading:  March 2025 
+2026-07-11T14:45:55.800Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Origin Input with: VOHS
+2026-07-11T14:45:57.283Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Origin Input
+2026-07-11T14:46:00.216Z [INFO] [uiActions.ts:43]: [Search the flights between two airports] Filling Destination Input with: VOBL
+2026-07-11T14:46:00.723Z [INFO] [uiActions.ts:99]: [Search the flights between two airports] Pressing ArrowDown on DownArrow in Destination Input
+2026-07-11T14:46:01.774Z [INFO] [uiActions.ts:28]: [Search the flights between two airports] Clicking: Search Flights Button
+2026-07-11T14:46:03.651Z [ERROR] [uiActions.ts:112]: [verifying the client Side delay] Click failed: homepage link | Error: locator.click: Test timeout of 50000ms exceeded.
+Call log:
+[2m  - waiting for getByText('UITAP')[22m
+

@@ -22,32 +22,32 @@ export class UIActions {
     constructor(private page: Page,
         private log: TestLogger = createTestLogger()) { }
 
-    async click(locator: Locator, name: string) {
+    async click(locator: Locator, name: string):Promise<void> {
         await test.step(`Click: ${name}`, async () => {
             try {
                 this.log.info(`Clicking: ${name}`);
                 await locator.click();
-            } catch (error: any) {
+            } catch (error: unknown) {
                 await this.handleError(error, `Click failed: ${name}`);
             }
-        /*     await this.page.screenshot({
-            path: `screenshots/${name}.png`
-        }); */
+            /*     await this.page.screenshot({
+                path: `screenshots/${name}.png`
+            }); */
         });
     }
 
     async fill(locator: Locator, value: string, name: string) {
         await test.step(`Fill: ${name}`, async () => {
             try {
-                await locator.clear();
+                //await locator.clear(); fill already clears the field before filling
                 this.log.info(`Filling ${name} with: ${value}`);
                 await locator.fill(value);
 
             } catch (error: any) {
                 await this.handleError(error, `Fill failed: ${name}`);
             }
-       
         });
+
     }
 
     async check(locator: Locator, name: string) {
@@ -62,45 +62,44 @@ export class UIActions {
         });
     }
 
-    async getText(locator: Locator, name: string): Promise<string | null> {
+    async getText(locator: Locator, name: string): Promise<string> {
         return await test.step(`Get Text: ${name}`, async () => {
             try {
                 const textContent = await locator.textContent();
 
                 const text =
                     textContent && textContent.trim().length > 0
-                        ? textContent
+                        ? textContent.trim()
                         : await locator.inputValue();
                 this.log.info(`Text from ${name}: ${text}`);
-                return text ?? '';
+                return text;
 
 
-            } catch (error: any) {
+            } catch (error: unknown) {
                 await this.handleError(error, `GetText failed: ${name}`);
-                return null;
             }
         });
     }
     /* */
 
     async waitForVisible(locator: Locator, name: string) {
-        await test.step(`Waiting for ${name} to be visisble`, async () => {
+        await test.step(`Waiting for ${name} to be visible`, async () => {
             try {
-                this.log.info(`Waiting for ${name} to be visisble`);
+                this.log.info(`Waiting for ${name} to be visible`);
                 await locator.waitFor({ state: 'visible', timeout: TIMEOUTS.ELEMENT_VISIBLE });
-            } catch (error: any) {
+            } catch (error: unknown) {
                 await this.handleError(error, `Waiting for failed: ${name}`);
             }
         })
     }
-    async DownArrow(name: string) {
+    async downArrow(name: string) {
         await test.step(`Pressing ArrowDown on ${name}`, async () => {
             try {
                 this.log.info(`Pressing ArrowDown on ${name}`);
                 await this.page.keyboard.press('ArrowDown');
                 //await this.page.mouse.dblclick(0,0);
-                  await this.page.keyboard.press('Enter');
-            } catch (error: any) {
+                await this.page.keyboard.press('Enter');
+            } catch (error: unknown) {
                 await this.handleError(error, `ArrowDown failed: ${name}`);
             }
         });
@@ -108,8 +107,9 @@ export class UIActions {
     /**
      *  Centralized Error Handler
      */
-    private async handleError(error: any, message: string) {
-        this.log.error(`${message} | Error: ${error.message}`);
+    private async handleError(error: unknown, message: string) {
+        const err = error instanceof Error ? error : new Error(String(error));
+        this.log.error(`${message} | Error: ${err.message}`);
 
         //  Attach screenshot to Allure
         await test.info().attach('Failure Screenshot', {
@@ -119,7 +119,7 @@ export class UIActions {
 
         // Attach error details
         await test.info().attach('Error Details', {
-            body: error.stack || error.message,
+            body: err.stack || err.message,
             contentType: 'text/plain'
         });
 
