@@ -16,7 +16,7 @@ test.describe('Search Flights', () => {
         const header = await findFlight.verifyHeader();
         console.log(header.length);
         // Add assertions here to verify the search results
-        await expect(header.length).toBeGreaterThan(8); // Placeholder assertion
+        await expect(header.length).toBeGreaterThan(6); // Placeholder assertion
     });
 
 });

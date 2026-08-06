@@ -13,7 +13,7 @@ for (const date of testdate) {
             const currentDate =
                 await page.locator("button[class='appearance-ghost size-medium shape-rectangle icon-end status-basic nb-transition']").textContent();
             logger.debug(`Calendar heading: ${currentDate}`);
-            if (currentDate?.trim() == 'February 2025') { //? means if null return undefined else call .trim()
+            if (currentDate?.trim() == 'January 2026') { //? means if null return undefined else call .trim()
                 break;
             }
             await page.locator('.prev-month').click();

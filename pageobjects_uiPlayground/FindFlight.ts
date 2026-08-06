@@ -34,11 +34,11 @@ export class FindFlight {
     }
     async enterOrigin(origin: string) {
         await this.actions.fill(this.originInput, origin, 'Origin Input');
-        await this.actions.DownArrow('DownArrow in Origin Input');
+        await this.actions.downArrow('DownArrow in Origin Input');
     }
     async enterDestination(destination: string) {
         await this.actions.fill(this.destinationInput, destination, 'Destination Input');
-        await this.actions.DownArrow('DownArrow in Destination Input');
+        await this.actions.downArrow('DownArrow in Destination Input');
     }
     async clickFindFlights() {
         await this.actions.click(this.searchButton.last(), 'Search Flights Button');
